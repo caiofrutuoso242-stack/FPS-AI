@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Frame Booster</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #080d18;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 25px;
+}
+.card {
+  background: #121d30;
+  border: 1px solid #263b5b;
+  border-radius: 18px;
+  padding: 22px;
+  margin: 18px auto;
+  max-width: 420px;
+}
+h1 { color: #36d5ff; }
+.fps {
+  font-size: 55px;
+  font-weight: bold;
+  color: #36e6a0;
+  margin: 15px;
+}
+button, select {
+  width: 100%;
+  padding: 15px;
+  margin-top: 12px;
+  border: 0;
+  border-radius: 12px;
+  font-size: 16px;
+}
+button {
+  background: #16b8e8;
+  color: #07111d;
+  font-weight: bold;
+}
+select { background: #263b5b; color: white; }
+.note { color: #aabbd0; font-size: 13px; }
+</style>
+</head>
+<body>
+
+<h1>AI FRAME BOOSTER</h1>
+<p>Intelligent Frame Generation</p>
+
+<div class="card">
+  <h3>FPS Monitor</h3>
+  <div class="fps" id="fps">--</div>
+  <p>Monitor demonstrativo</p>
+</div>
+
+<div class="card">
+  <h3>Frame Multiplier</h3>
+  <select id="multiplier">
+    <option value="1">1x - Normal</option>
+    <option value="2">2x - Frame Generation</option>
+  </select>
+
+  <h3>Performance Mode</h3>
+  <select id="quality">
+    <option>Balanced</option>
+    <option>Performance</option>
+    <option>Quality</option>
+  </select>
+
+  <button onclick="startBooster()">
+    ATIVAR BOOSTER
+  </button>
+
+  <button onclick="stopBooster()">
+    DESATIVAR
+  </button>
+
+  <p id="status" class="note">
+    Aguardando ativação
+  </p>
+</div>
+
+<p class="note">
+AI Frame Booster - Android Edition
+</p>
+
+<script>
+let active = false;
+
+function startBooster() {
+  active = true;
+  document.getElementById("status").textContent =
+    "Perfil selecionado. Geração real de quadros ainda não implementada.";
+}
+
+function stopBooster() {
+  active = false;
+  document.getElementById("status").textContent =
+    "Booster desativado.";
+}
+</script>
+
+</body>
+</html>
